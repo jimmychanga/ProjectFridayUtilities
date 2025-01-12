@@ -1,0 +1,10 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"Friday_Authorization" : "",
+	"Discord_Channel" : "",
+	"Discord_Server" : "",
+	"Discord_Token" : "",
+	"Hass_Server": "",
+	"Address" :  "",
+	"Port" :  ""
+}

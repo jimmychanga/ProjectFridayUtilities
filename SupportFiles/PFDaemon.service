@@ -1,0 +1,13 @@
+[Unit]
+Description=Project Friday Coordination Daemon
+DefaultDependencies=no
+After=network.target
+
+[Service]
+Type=simple
+User=jimmychanga
+ExecStart=/usr/bin/python3 /home/jimmychanga/Scripts/friday_scripts/PFDaemon.py
+StandardInput=tty-force
+
+[Install]
+WantedBy=multi-user.target
