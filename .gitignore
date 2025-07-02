@@ -9,6 +9,7 @@
 *.user
 *.userosscache
 *.sln.docstates
+friday_api.sock
 ProjectFridayUtilities.config
 SupportFiles/ProjectFridayUtilities.config
 
