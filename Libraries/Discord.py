@@ -23,7 +23,7 @@ def PrepMessage(message, title, color, image):
                 "url": fridayBaseUrl + image
             },         
             "footer":{
-                "text":"Friday Notification v2.1",
+                "text":"Friday Notification v2.3",
                 "icon_url":"https://bodiddely.com/wp-content/uploads/2024/07/84b1c-favicon-32x32-1.png"
             }
         }]

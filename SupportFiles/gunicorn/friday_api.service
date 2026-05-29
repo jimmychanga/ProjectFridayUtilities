@@ -6,8 +6,8 @@ After=network.target
 User=friday
 Group=friday_api
 WorkingDirectory=/home/friday/Scripts/FridayUtilities
-Environment="PATH=/home/friday/Scripts/FridayUtilities/pfenv/bin"
-ExecStart=/home/friday/Scripts/FridayUtilities/pfenv/bin/gunicorn --workers 3 --bind unix:friday_api.sock -m 007 friday_api:app
+Environment="PATH=/home/friday/Scripts/FridayUtilities/.venv/bin"
+ExecStart=/home/friday/Scripts/FridayUtilities/pfenv/bin/gunicorn --workers 13 --bind unix:friday_api.sock -m 007 friday_api:app
 
 [Install]
 WantedBy=multi-user.target
